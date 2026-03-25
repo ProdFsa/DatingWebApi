@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatingWebApi", "DatingWebApi\DatingWebApi.csproj", "{CEEC0A6F-F700-48BA-91B7-ADC39B31135E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatingCommon", "DatingCommon\DatingCommon.csproj", "{B02272C7-5839-4DED-B432-181D6F98648C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatingDatabase", "DatingDatabase\DatingDatabase.csproj", "{1857C2AC-47C0-441C-A77D-7EBA7D70F325}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatingDatabaseScripts", "DatingDatabaseScripts\DatingDatabaseScripts.csproj", "{2DE160D2-FE58-46F3-8527-6561CFE0612B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatingEntities", "DatingEntities\DatingEntities.csproj", "{03C102F7-EF9E-4651-8ECC-9D4887BEB597}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatingServices", "DatingServices\DatingServices.csproj", "{63B72832-8FE0-4B51-93AD-0B1BBDAEF847}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CEEC0A6F-F700-48BA-91B7-ADC39B31135E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CEEC0A6F-F700-48BA-91B7-ADC39B31135E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CEEC0A6F-F700-48BA-91B7-ADC39B31135E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CEEC0A6F-F700-48BA-91B7-ADC39B31135E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B02272C7-5839-4DED-B432-181D6F98648C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B02272C7-5839-4DED-B432-181D6F98648C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B02272C7-5839-4DED-B432-181D6F98648C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B02272C7-5839-4DED-B432-181D6F98648C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1857C2AC-47C0-441C-A77D-7EBA7D70F325}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1857C2AC-47C0-441C-A77D-7EBA7D70F325}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1857C2AC-47C0-441C-A77D-7EBA7D70F325}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1857C2AC-47C0-441C-A77D-7EBA7D70F325}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2DE160D2-FE58-46F3-8527-6561CFE0612B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DE160D2-FE58-46F3-8527-6561CFE0612B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DE160D2-FE58-46F3-8527-6561CFE0612B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DE160D2-FE58-46F3-8527-6561CFE0612B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03C102F7-EF9E-4651-8ECC-9D4887BEB597}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03C102F7-EF9E-4651-8ECC-9D4887BEB597}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03C102F7-EF9E-4651-8ECC-9D4887BEB597}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03C102F7-EF9E-4651-8ECC-9D4887BEB597}.Release|Any CPU.Build.0 = Release|Any CPU
+		{63B72832-8FE0-4B51-93AD-0B1BBDAEF847}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63B72832-8FE0-4B51-93AD-0B1BBDAEF847}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63B72832-8FE0-4B51-93AD-0B1BBDAEF847}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63B72832-8FE0-4B51-93AD-0B1BBDAEF847}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CC583FF3-1892-4447-8A09-0F75D2062407}
+	EndGlobalSection
+EndGlobal
